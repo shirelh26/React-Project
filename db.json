@@ -1,0 +1,199 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@fit.com",
+      "password": "Admin123!",
+      "name": "Shany Admin",
+      "isAdmin": true
+    },
+    {
+      "id": "2",
+      "email": "user@fit.com",
+      "password": "User123!",
+      "name": "Israeli Israeli",
+      "isAdmin": false
+    },
+    {
+      "id": "b87e",
+      "name": "שיראל חסון",
+      "email": "sh0583237297@gmail.com",
+      "password": "123456Ss",
+      "isAdmin": false
+    },
+    {
+      "id": "5a8f",
+      "name": "דבורה בן דנון",
+      "email": "sgb@gmail.com",
+      "password": "Sdhjj12jiiui",
+      "isAdmin": false
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Kettlebell Pink",
+      "category": "Weights",
+      "price": 150,
+      "image": "/images/image (1).png",
+      "salesCount": 12
+    },
+    {
+      "id": "3",
+      "name": "Dumbbells Yellow 1kg",
+      "category": "Weights",
+      "price": 50,
+      "image": "/images/image (3).png",
+      "salesCount": 30
+    },
+    {
+      "id": "0ee7",
+      "name": "כדור כחול",
+      "category": "Cardio",
+      "price": 80,
+      "image": "/images/image (2).png",
+      "salesCount": 0
+    },
+    {
+      "id": "20b1",
+      "name": "מגוון משקולות",
+      "category": "Weights",
+      "price": 200,
+      "image": "/images/image (4).png",
+      "salesCount": 0
+    },
+    {
+      "id": "a462",
+      "name": "גומיית מתח",
+      "category": "Accessories",
+      "price": 50,
+      "image": "/images/image (5).png",
+      "salesCount": 0
+    },
+    {
+      "id": "d374",
+      "name": "מזרן יוגה",
+      "category": "Yoga",
+      "price": 150,
+      "image": "/images/image (10).png",
+      "salesCount": 0
+    },
+    {
+      "id": "964b",
+      "name": "משקולת יד",
+      "category": "Weights",
+      "price": 80,
+      "image": "/images/image (9).png",
+      "salesCount": 0
+    },
+    {
+      "id": "d495",
+      "name": "מכשיר מדרגות",
+      "category": "Accessories",
+      "price": 2100,
+      "image": "/images/image (8).png",
+      "salesCount": 0
+    },
+    {
+      "id": "092f",
+      "name": "כדורי משקולת",
+      "category": "Weights",
+      "price": 25,
+      "image": "/images/image (7).png",
+      "salesCount": 0
+    },
+    {
+      "id": "5fd5",
+      "name": "מקפצה",
+      "category": "Cardio",
+      "price": 120,
+      "image": "/images/image (15).png",
+      "salesCount": 0
+    },
+    {
+      "id": "4904",
+      "name": "קוביה",
+      "category": "Cardio",
+      "price": 15,
+      "image": "/images/image (13).png",
+      "salesCount": 0
+    },
+    {
+      "id": "0f8f",
+      "name": "מזרן אירובי",
+      "category": "Cardio",
+      "price": 35,
+      "image": "/images/image (12).png",
+      "salesCount": 0
+    },
+    {
+      "id": "b181",
+      "name": "שק איגרוף",
+      "category": "Accessories",
+      "price": 500,
+      "image": "/images/image (11).png",
+      "salesCount": 0
+    },
+    {
+      "id": "e882",
+      "name": "מכשיר ריצה",
+      "category": "Accessories",
+      "price": 2500,
+      "image": "/images/image (22).png",
+      "salesCount": 0
+    },
+    {
+      "id": "b328",
+      "name": "אביזרים",
+      "category": "Cardio",
+      "price": 280,
+      "image": "/images/image (30).png",
+      "salesCount": 0
+    },
+    {
+      "id": "2b2e",
+      "name": "מכשיר ספינינג",
+      "category": "Accessories",
+      "price": 2800,
+      "image": "/images/image (23).png",
+      "salesCount": 0
+    },
+    {
+      "id": "436c",
+      "name": "מוט",
+      "category": "Cardio",
+      "price": 60,
+      "image": "/images/image (28).png",
+      "salesCount": 0
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "productId": "1",
+      "userId": "2",
+      "content": "מוצר מעולה, איכותי מאוד!"
+    },
+    {
+      "id": "fe10",
+      "productId": null,
+      "userId": "b87e",
+      "userName": "שיראל חסון",
+      "content": "מדהיםםםם"
+    },
+    {
+      "id": "c365",
+      "productId": "3",
+      "userId": "5a8f",
+      "userName": "דבורה בן דנון",
+      "content": "היה מעולההה"
+    },
+    {
+      "id": "3a87",
+      "productId": "20b1",
+      "userId": "1",
+      "userName": "Shany Admin",
+      "content": "מוצר מעולה\n"
+    }
+  ]
+}
